@@ -1,0 +1,10 @@
+{
+  "owners": ["eigensoundlab"],
+  "repos": [
+    "sandner-art/Synesthetica",
+    "sandner-art/Poly-Sim",
+    "sandner-art/Audio-Shader-Studio",
+    "sandner-art/Cymatic-Chladni-Explorer",
+    "sandner-art/Polysonic-Fourier"
+  ]
+}

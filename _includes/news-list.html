@@ -1,0 +1,14 @@
+{%- comment -%} news-list.html — max (optional). Merges _data/news.yml with GitHub news. {%- endcomment -%}
+{% assign all_news = site.data.news %}
+{% if site.data.github.news %}{% assign all_news = all_news | concat: site.data.github.news %}{% endif %}
+{% assign all_news = all_news | sort: "date" | reverse %}
+{% assign news_max = include.max | default: 1000 %}
+<ul class="rows">
+{% for n in all_news limit: news_max %}
+<li class="row">
+<p class="kicker">{{ n.tag }} · <time datetime="{{ n.date }}">{{ n.date | date: "%-d %b %Y" }}</time></p>
+<p class="row-title">{% if n.url %}<a href="{{ n.url }}">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}</p>
+{% if n.text %}<p class="row-text">{{ n.text }}</p>{% endif %}
+</li>
+{% endfor %}
+</ul>

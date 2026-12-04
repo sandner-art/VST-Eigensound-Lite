@@ -1,0 +1,9 @@
+{%- comment -%} tile.html — name, blurb, url, field, icon, docs, code, updated {%- endcomment -%}
+<li class="tile" data-field="{{ include.field }}"{% if include.updated %} data-updated="{{ include.updated | date: '%Y-%m-%d' }}"{% endif %}>
+<span class="icon-tile">{% include icon.html icon=include.icon size=48 %}</span>
+<div class="tile-body">
+<h3 class="tile-name"><a class="tile-link" href="{{ include.url }}">{{ include.name }}</a></h3>
+<p class="tile-blurb">{{ include.blurb }}</p>
+<p class="tile-meta"><span class="fresh-label" hidden></span>{% if include.docs %}<a href="{{ include.docs }}">Docs</a>{% endif %}{% if include.code %}<a href="{{ include.code }}">Code</a>{% endif %}</p>
+</div>
+</li>

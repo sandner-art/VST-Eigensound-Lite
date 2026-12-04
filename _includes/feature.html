@@ -1,0 +1,9 @@
+{%- comment -%} feature.html — name, text, url, icon, cta, more_label, more_url, spot {%- endcomment -%}
+<li class="feature{% if include.spot %} is-spotlight{% endif %}">
+<span class="icon-tile icon-tile--lg">{% include icon.html icon=include.icon size=80 %}</span>
+<div class="feature-body">
+<h3>{{ include.name }}</h3>
+<p>{{ include.text }}</p>
+<p class="actions"><a class="btn btn--primary" href="{{ include.url }}">{{ include.cta | default: "Launch" }}<span class="visually-hidden"> {{ include.name }}</span></a>{% if include.more_url %}<a class="btn" href="{{ include.more_url }}">{{ include.more_label | default: "More" }}</a>{% endif %}</p>
+</div>
+</li>

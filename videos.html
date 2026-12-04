@@ -1,47 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Videos | eigensound|lab</title>
-    <meta name="description" content="Demonstration videos of the eigensound|lab interactive sonification applications.">
-    
-    <!-- Link to external CSS -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <a href="index.html"><img src="eigen-logo.png" alt="Eigensound Logo" class="logo"></a>
-        <p class="subtitle">Quantum-Relativistic Sound Synthesis with Eigenmode Resonance</p>
-        
-        <nav>
-            <ul class="main-nav">
-                <li><a href="index.html" aria-label="Home">Home</a></li>
-                <li><a href="about.html" aria-label="About the eigensound project">About</a></li>
-                <li><a href="papers.html" aria-label="Research papers on eigensound">Papers</a></li>
-                <li><a href="videos.html" class="active" aria-label="Demonstration videos">Videos</a></li>
-            </ul>
-        </nav>
-
-        <div class="content-section">
-            <h2>Demonstration Videos</h2>
-            <p>Explore the interactive applications through these video demonstrations.</p>
-
-            <h3>eigensound | lite Demo</h3>
-            <div class="video-container">
-                <!-- Replace dQw4w9WgXcQ with your actual YouTube video ID -->
-                <iframe src="https://www.youtube.com/embed/ic9H5uYrxuE?si=rOPQOCbNVdiaaEAm" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div> 
-
-            <h3>The Geometric Rhythm Lab Demo</h3>
-            <div class="video-container">
-                 <!-- Replace dQw4w9WgXcQ with your actual YouTube video ID -->
-                <iframe src="https://www.youtube.com/embed/DdwzGqNt2wo?si=N0VxUwO35_OVhzgS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-
-        </div>
-
-        <p class="subtitle" style="margin-top: 40px;">Open-source scientific sonification research. Copyright © 2025 Daniel Sandner.</p>
-    </div>
-</body>
-</html>
+---
+layout: base
+title: Videos
+description: "Video demonstrations of the eigensound|lab instruments."
+---
+<section class="page-head">
+<h1>Videos</h1>
+<p class="lead">Explore the interactive applications through these video demonstrations. A video loads from YouTube only when you press play.</p>
+</section>
+<ul class="video-grid">
+{% for v in site.data.videos %}
+{% assign vi = site.data.instruments | where: "id", v.instrument | first %}
+<li class="video-card" id="v-{{ v.id }}">
+<a class="video-frame" href="https://www.youtube.com/watch?v={{ v.id }}" data-yt="{{ v.id }}" aria-label="Play video: {{ v.title | escape }}">{% if v.thumb %}<img src="{{ v.thumb }}" alt="" loading="lazy">{% else %}{% include icon.html icon=vi.icon size=120 %}{% endif %}<span class="play play--lg"></span></a>
+<h2>{{ v.title }}</h2>
+{% if vi %}<p class="meta"><a href="{{ vi.url }}">Launch {{ vi.name }} →</a></p>{% endif %}
+</li>
+{% endfor %}
+</ul>

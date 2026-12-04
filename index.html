@@ -1,318 +1,144 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO and Page Information -->
-    <title>eigensound|lab - Quantum Sound Synthesis</title>
-    <meta name="description" content="eigensound|lab: An open-source research project exploring quantum-relativistic sound synthesis and sonification using eigenmode resonance.">
-    <meta name="keywords" content="eigensound, sonification, physics, sound synthesis, quantum mechanics, general relativity, VST, open source">
+---
+layout: base
+description: "eigensound|lab: playable sonification instruments built from quantum mechanics, geometry and motion, the papers behind them, and notes on how they work."
+---
+{% assign repos = site.data.github.repos %}
+{% assign fmax = site.hub.featured_max | default: 3 %}
 
-    <!-- Social Media Preview (Open Graph & Twitter) -->
-    <meta property="og:title" content="eigensound|lab - Quantum Sound Synthesis">
-    <meta property="og:description" content="Exploring quantum-relativistic sound synthesis and sonification with eigenmode resonance.">
-    <meta property="og:image" content="https://eigensound.com/eigensound-viz-1.png">
-    <meta property="og:url" content="https://eigensound.com">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="eigensound|lab - Quantum Sound Synthesis">
-    <meta name="twitter:description" content="Exploring quantum-relativistic sound synthesis and sonification with eigenmode resonance.">
-    <meta name="twitter:image" content="https://eigensound.com/eigensound-social-media-screens2.png">
+<section class="hero">
+<p class="kicker">{{ site.tagline }}</p>
+<h1>Instruments for hearing physics, mathematics and image.</h1>
+<p class="lead">eigensound|lab is an open-source research hub by {{ site.author }}: playable sonification experiments, the papers behind them, and notes that explain how they work.</p>
+</section>
 
-    <!-- Favicon (Ensure these files exist) -->
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<section class="featured" aria-labelledby="featured-h">
+<h2 class="label" id="featured-h">Featured</h2>
+<ul class="feature-grid">
+{% assign fcount = 0 %}
+{% for it in site.data.instruments %}
+{% assign gh = false %}{% if it.repo %}{% assign gh = repos | where: "full_name", it.repo | first %}{% endif %}
+{% assign is_featured = false %}{% if it.featured or gh.featured %}{% assign is_featured = true %}{% endif %}
+{% if gh.hidden %}{% assign is_featured = false %}{% endif %}
+{% if is_featured and fcount < fmax %}
+{% assign fcount = fcount | plus: 1 %}
+{% assign spot = false %}{% if it.spotlight or gh.spotlight %}{% assign spot = true %}{% endif %}
+{% assign f_text = it.featured_text | default: it.blurb %}
+{% assign f_more_url = it.more_url | default: it.docs | default: it.code %}
+{% assign f_more_label = it.more_label %}
+{% unless f_more_label %}{% if it.docs %}{% assign f_more_label = "Docs" %}{% else %}{% assign f_more_label = "Code" %}{% endif %}{% endunless %}
+{% include feature.html name=it.name text=f_text url=it.url icon=it.icon cta=it.launch_label more_label=f_more_label more_url=f_more_url spot=spot %}
+{% endif %}
+{% endfor %}
+{% assign known = site.data.instruments | map: "repo" | compact %}
+{% for r in repos %}
+{% if r.featured and fcount < fmax %}{% unless r.hidden or known contains r.full_name %}
+{% assign fcount = fcount | plus: 1 %}
+{% assign r_url = r.homepage | default: r.url %}
+{% include feature.html name=r.name text=r.description url=r_url more_label="Repository" more_url=r.url spot=r.spotlight %}
+{% endunless %}{% endif %}
+{% endfor %}
+</ul>
+</section>
 
-    <!-- Link to external CSS -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <a href="index.html"><img src="eigen-logo.png" alt="Eigensound Logo" class="logo"></a>
-        <p class="subtitle">Quantum-Relativistic Sound Synthesis with Eigenmode Resonance and Other Mishaps</p>
-        
-        <!-- Navigation Menu -->
-        <nav>
-            <ul class="main-nav">
-                <li><a href="index.html" class="active" aria-label="Home">Home</a></li>
-                <li><a href="about.html" aria-label="About the eigensound project">About</a></li>
-                <li><a href="papers.html" aria-label="Research papers on eigensound">Papers</a></li>
-                <li><a href="videos.html" aria-label="Demonstration videos">Videos</a></li>
-            </ul>
-        </nav>
+<section class="catalogue" id="instruments" aria-labelledby="catalogue-h" data-catalogue data-initial="{{ site.hub.catalogue_initial | default: 9 }}">
+<div class="section-head">
+<h2 id="catalogue-h">Catalogue</h2>
+<p class="meta" data-count aria-live="polite">Instruments and tools</p>
+</div>
+<div class="filters" role="group" aria-label="Filter by field" hidden>
+<button type="button" class="pill is-on" data-filter="all" aria-pressed="true">All</button>
+{% for f in site.data.fields %}<button type="button" class="pill" data-filter="{{ f.id }}" aria-pressed="false">{{ f.label }}</button>
+{% endfor %}
+</div>
+<ul class="tile-grid">
+{% for it in site.data.instruments %}
+{% assign gh = false %}{% if it.repo %}{% assign gh = repos | where: "full_name", it.repo | first %}{% endif %}
+{% unless gh.hidden %}
+{% assign updated = it.updated | default: gh.pushed_at %}
+{% include tile.html name=it.name blurb=it.blurb url=it.url field=it.field icon=it.icon docs=it.docs code=it.code updated=updated %}
+{% endunless %}
+{% endfor %}
+{% for r in repos %}
+{% if r.field %}{% unless r.hidden or known contains r.full_name %}
+{% assign r_url = r.homepage | default: r.url %}
+{% include tile.html name=r.name blurb=r.description url=r_url field=r.field code=r.url updated=r.pushed_at %}
+{% endunless %}{% endif %}
+{% endfor %}
+</ul>
+<button type="button" class="btn more" data-more hidden>Show all</button>
+<details class="note">
+<summary>Before you play</summary>
+<p>These are development demos and proofs of concept. Some are very early releases, so expect placeholder features and bugs. Start at low volume and do not test on powerful sound systems.</p>
+<p>If an app slows down or a note keeps looping, refresh the page (Ctrl + R, or Cmd + R on a Mac); add Shift for a hard refresh.</p>
+</details>
+</section>
 
-        <div class="page-grid">
-            <!-- Add your artifact pages here -->
-            <a href="eigensound_lite" class="page-card">
-                <div class="page-title">eigensound | lite</div>
-                <div class="page-description">A test app for dual-validity sonification.</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="quantum-title"><title id="quantum-title">Quantum Icon</title><g stroke="black" stroke-width="2" fill="none"><circle cx="50" cy="50" r="20" stroke-dasharray="5 3"/><circle cx="50" cy="50" r="32" stroke-dasharray="5 3"/><circle cx="50" cy="50" r="44" stroke-dasharray="5 3"/></g><circle cx="50" cy="50" r="6" fill="black"/></svg>
-            </a>
-            
-            <a href="eigensound_improved_v35" class="page-card">
-                <div class="page-title">eigensound | gr.qm</div>
-                <div class="page-description">Advanced Sonification for General Relativity and Quantum Mechanics</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="eigen-response-title"><title id="eigen-response-title">System Excitation and Response Icon</title><g stroke="black" fill="none"><path d="M 5,50 H 20 L 25,45 V 55 L 30,50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="50" r="6" fill="black" stroke="none"/><circle cx="50" cy="50" r="12" stroke-width="2" stroke-dasharray="3 2"/><g stroke-width="4" stroke-linecap="round"><path d="M 68,32 L 74,26" /><path d="M 68,68 L 74,74" /><path d="M 32,68 L 26,74" /><path d="M 32,32 L 26,26" /></g><g stroke-width="2" stroke-linecap="round" opacity="0.4"><path d="M 76,24 L 82,18" /><path d="M 76,76 L 82,82" /><path d="M 24,76 L 18,82" /><path d="M 24,24 L 18,18" /></g></g></svg>
-            </a>
-            
-            <a href="eigensound-v030-complete" class="page-card">
-                <div class="page-title">eigensound | alpha</div>
-                <div class="page-description">Advanced Sonification with Eigenvalues and Eigenvectors (v0.3.0a)</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="qg-spectrum-title"><title id="qg-spectrum-title">Quantum Gravity Spectrum Sonification Icon</title><g stroke="black" fill="none"><circle cx="50" cy="85" r="8" fill="black" stroke="none"/><path d="M 25,85 A 25 15 0 0 1 75,85" stroke-width="2" stroke-dasharray="4 2"/><path d="M 10,85 A 40 25 0 0 1 90,85" stroke-width="2" stroke-dasharray="4 2"/><g stroke-width="3" stroke-linecap="round"><path d="M 30 72 V 20"/><path d="M 40 78 V 40"/><path d="M 50 85 V 10"/><path d="M 60 78 V 50"/><path d="M 70 72 V 30"/></g></g></svg>
-            </a>
+<div class="trio">
 
-            <a href="https://github.com/sandner-art/VST-Eigensound-Lite" class="page-card">
-                <div class="page-title">eigensound | project</div>
-                <div class="page-description">Learn more about the project</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="eigensound-title"><title id="eigensound-title">Eigensound Unified Icon</title><g stroke="black" fill="none"><circle cx="50" cy="50" r="8" fill="black" stroke="none"/><circle cx="50" cy="50" r="18" stroke-width="2" stroke-dasharray="4 2"/><g stroke-width="5" stroke-linecap="round"><path d="M 50,28 A 10 10 0 0 0 50,28.01" transform="rotate(45 50 50)"/><path d="M 50,28 A 10 10 0 0 0 50,28.01" transform="rotate(135 50 50)"/><path d="M 50,28 A 10 10 0 0 0 50,28.01" transform="rotate(225 50 50)"/><path d="M 50,28 A 10 10 0 0 0 50,28.01" transform="rotate(315 50 50)"/></g></g></svg>
-            </a>  
-            
-            <a href="eigensound-vector_v98" class="page-card">
-                <div class="page-title">eigensound | vector</div>
-                <div class="page-description">Development of the instruments based on eigenvalue sonification</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="qg-wave-synth-title"><title id="qg-wave-synth-title">Quantum Gravity Waveform Synthesis Icon</title><g stroke="black" fill="none"><circle cx="50" cy="85" r="8" fill="black" stroke="none"/><path d="M 25,85 A 25 15 0 0 1 75,85" stroke-width="2" stroke-dasharray="4 2"/><path d="M 10,85 A 40 25 0 0 1 90,85" stroke-width="2" stroke-dasharray="4 2"/><path d="M 20,40 C 30,10 40,50 50,40 L 60,20 V 60 L 70,50 C 80,30 85,60 90,50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g></svg>
-            </a>
-            
-            <a href="https://github.com/sandner-art/VST-Eigensound-Lite/blob/main/docs/index.md" class="page-card">
-                <div class="page-title">eigensound | news</div>
-                <div class="page-description">New docs, research, or modules</div>
-                <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="q-jump-title"><title id="q-jump-title">Quantum Jump Sonification Icon</title><g stroke="black" fill="none"><circle cx="50" cy="50" r="22" stroke-width="2" stroke-dasharray="4 3"/><circle cx="50" cy="50" r="40" stroke-width="2" stroke-dasharray="4 3"/><path d="M 50,28 A 20 20 0 0 1 68,36" stroke-width="2.5"/><path d="M 69,32 L 68,36 L 64,37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 72,34 C 77,24 82,44 87,34" stroke-width="2.5" stroke-linecap="round"/></g></svg>
-            </a>
-            
-            <a href="eigensound-web-synth-app_v3" class="page-card">
-                <div class="page-title">eigensound | synth</div>
-                <div class="page-description">MIDI synth with oscillators and effects. Generate complex timbres using mathematical equations from physics. </div>
-            </a>
+<section class="panel" id="news" aria-labelledby="news-h">
+<h2 id="news-h">News</h2>
+{% include news-list.html max=4 %}
+<a class="more-link" href="{{ '/news.html' | relative_url }}">All news →</a>
+</section>
 
-            <a href="inversion_geometry_sound_v10.html" class="page-card">
-                <div class="page-title">eigensound | ingeo</div>
-                <div class="page-description">Inversive Geometry Sound Laboratory. Browser-based sound synthesis and processing tool demo. </div>
-            </a>   
-            <div class="video-container">
-                 <!-- Replace dQw4w9WgXcQ with your actual YouTube video ID -->
-                <iframe src="https://www.youtube.com/embed/DdwzGqNt2wo?si=N0VxUwO35_OVhzgS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-                        <div class="video-container">
-                <!-- Replace dQw4w9WgXcQ with your actual YouTube video ID -->
-                <iframe src="https://www.youtube.com/embed/ic9H5uYrxuE?si=rOPQOCbNVdiaaEAm" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>             
-            <a href="scientific_music_visualizer_v20" class="page-card">
-                <div class="page-title">eigensound | viz</div>
-                <img src="eigensound-viz-1.png" width="250" height="120" alt="Real-time music visualization engine screenshot">
-                <div class="page-description">Real-time music visualization engine implementing physics-based audio analysis. </div>
-            </a>
-            
-            <a href="eigensound-geometric/index.html" class="page-card">
-                <div class="page-title">geometric (edu lab)</div>
-                <img src="eigensound-geometric/screenshot2.png" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
+<section class="panel" id="papers" aria-labelledby="papers-h">
+<h2 id="papers-h">Papers in the works</h2>
+<ul class="rows">
+{% for p in site.data.papers %}
+<li class="row row--paper">
+<span class="paper-id">{{ p.id }}</span>
+<div>
+<p class="row-title row-title--light"><a href="{{ '/papers.html' | relative_url }}#{{ p.id | downcase }}">{{ p.title }}</a></p>
+<p class="row-status">{% include paper-status.html paper=p %}</p>
+</div>
+</li>
+{% endfor %}
+</ul>
+<a class="more-link" href="{{ '/papers.html' | relative_url }}">All abstracts →</a>
+</section>
 
-                <div class="page-description">An interactive rhythmic experiment with geometric ratios for percussion patterns and sound design.</div>
-            </a> 
+<section class="panel panel--live" aria-labelledby="live-h">
+<div class="section-head">
+<h2 id="live-h">Live from GitHub</h2>
+<p class="meta live"><span class="live-dot" aria-hidden="true"></span>updated daily</p>
+</div>
+<p class="meta">github.com/{{ site.hub.github_owner }}, most recently pushed first</p>
+<ul class="rows">
+{% assign lcount = 0 %}
+{% for r in repos %}{% if r.owner == site.hub.github_owner and lcount < 5 %}{% unless r.hidden %}
+{% assign lcount = lcount | plus: 1 %}
+<li class="row">
+<p class="row-title"><a class="accent" href="{{ r.url }}">{{ r.name }}</a></p>
+{% if r.description %}<p class="row-text">{{ r.description }}</p>{% endif %}
+<p class="meta">{{ r.language }}{% if r.language and r.pushed_at %} · {% endif %}{% if r.pushed_at %}updated <time datetime="{{ r.pushed_at }}">{{ r.pushed_at | date: "%-d %b %Y" }}</time>{% endif %}</p>
+</li>
+{% endunless %}{% endif %}{% endfor %}
+</ul>
+<a class="more-link" href="https://github.com/{{ site.hub.github_owner }}?tab=repositories">All repositories →</a>
+</section>
 
 </div>
 
-<div class="page-grid">
-            <!-- Example of a Page Card with integrated links -->
-            <div class="card page-card">
-                <div class="page-title">eigen~| molecular (edu lab)</div>
-                <img src="code/Quantum-Molecular/MolecularSynth/screenshot.png" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
+<div class="split">
 
-                <div class="page-description">An interactive web-based synthesizer that translates the structural properties of chemical molecules into sound and musical patterns.</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="code/Quantum-Molecular/MolecularSynth/molecular_vst_interface_v26.html">Launch</a>
-                    <a href="code/Quantum-Molecular/MolecularSynth/README.html">Docs</a>
-                </div>
+<section class="split-main" id="articles" aria-labelledby="articles-h">
+<h2 id="articles-h">Articles &amp; explanations</h2>
+{% include article-rows.html max=5 %}
+<a class="more-link" href="{{ '/articles.html' | relative_url }}">All articles →</a>
+</section>
 
-            </div>
-
-
-
-            <!-- Example of a Page Card with integrated links -->
-            <div class="card page-card">
-                <div class="page-title">eigen~| archimedean spiral</div>
-                <img src="code/Archimedea/screeshot.png" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-
-                <div class="page-description">An experiment in sound control, tonal visualiser based on Archimedean spiral transforming traditional linear representations of musical scales.</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="code/Archimedea/musical_spiral_visualizer_v18.html">Launch</a>
-                    <a href="code/Archimedea/README.html">Docs</a>
-                </div>
-</div> 
-
-            <div class="card page-card">
-                <div class="page-title">eigen~| euclid</div>
-                <img src="code/social/Euclid/social-preview-euclid.jpg" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-
-                <div class="page-description">Abstract mathematical concepts and sensory perception, inspired by Byrne’s 1847 work.</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="eigensound-euclid">Launch</a>
-                    <a href="eigensound-euclid/README.html">Docs</a>
-                </div>
-
-               
-            </div>
-
-            <div class="card page-card">
-                <div class="page-title">eigen~| foucault terraphone</div>
-                <img src="code/social/Foucault/social-preview-foucault-01.jpg" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-
-                <div class="page-description">An instrument concept test, visualisation and sonification of the Foucault pendulum and the Coriolis effect physics. </div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="eigensound-foucault/index.html">Launch</a>
-                    <a href="eigensound-foucault/README.html">Docs</a>
-                </div>
-
-               
-            </div>            
-
-
-                            <!-- Example of a Page Card with integrated links -->
-            <div class="card page-card">
-                <div class="page-title">eigen~| kinetic (edu lab)</div>
-
-                <div class="page-description">A mobile music and sound design instrument, testing kinetic effects.</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="mobile_synth_instrument_v12">Launch</a>
-                    <a href="code/Kinetic/Mobile/README.html">Docs</a>
-                </div>
-
-               
-            </div>
-
-            <div class="card page-card">
-                <div class="page-title">Synesthetica</div>
-                <img src="code/social/Synesthetica/social-preview-02.jpg" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-
-                <div class="page-description">An interactive environment for the multi-sensory exploration of mathematical functions.</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="https://synesthetica.netlify.app/">Launch</a>
-                    <a href="https://github.com/sandner-art/Synesthetica">Docs, Code</a>
-                </div>
-
-               
-            </div>  
-            
-            <div class="card page-card">
-                <div class="page-title">Poly-Sim</div>
-                <img src="code/social/Poly-Sim/social-preview-polysim.jpg" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-                <div class="page-description">A simulator of Self-Organizing Networks. Agent-based approximation of a global system on a 2D plane (without sound).</div>
-                
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="https://sandner-art.github.io/Poly-Sim/">Launch</a>
-                    <a href="https://github.com/sandner-art/Poly-Sim">Docs, Code</a>
-                </div>
-            </div> 
-            <div class="card page-card">
-                <div class="page-title">Audio Shader Studio</div>
-                <img src="code/social/Audio-Shader-Studio/social-preview-audioshaderstudio.jpg" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-                <div class="page-description">A real-time audio-reactive shader visualization for creative audio analysis and generative visual art (WebGL).</div>
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="https://sandner-art.github.io/Audio-Shader-Studio/">Launch</a>
-                    <a href="https://github.com/sandner-art/Audio-Shader-Studio">Docs, Code</a>
-                </div>
-
-            </div>              
-
-            <div class="card page-card">
-                <div class="page-title">Cymatix</div>
-                <img src="code/social/Cymatix/social-preview-01-cymatix.png" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-                <div class="page-description">Explore Chladni figures, particle clouds, and geometric deformations connected to sound waves.</div>
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="https://cymatix.netlify.app/">Launch</a>
-                    <a href="https://github.com/sandner-art/Cymatic-Chladni-Explorer">Docs, Code</a>
-                </div>
-
-
-            </div>    
-            
-            <div class="card page-card">
-                <div class="page-title">Polysonic</div>
-                <img src="code/social/Polysonic/social-preview-polysonic-fourier-01.png" width="250" height="120" alt="An interactive rhythmic geometry experiment app screenshot">
-                <div class="page-description">Synthesizer that explores the geometric sonification via Fourier analysis.</div>
-                <!-- This is the new, integrated link container -->
-                <div class="page-card-links">
-                    <a href="https://polysonic.netlify.app/">Launch</a>
-                    <a href="https://github.com/sandner-art/Polysonic-Fourier">Docs, Code</a>
-                </div>
-
-
-            </div>             
+<section class="panel split-rail" id="videos" aria-labelledby="watch-h">
+<h2 id="watch-h">Watch</h2>
+<ul class="rows">
+{% for v in site.data.videos limit: 3 %}
+{% assign vi = site.data.instruments | where: "id", v.instrument | first %}
+<li class="row row--video">
+<a class="video-thumb" href="{{ '/videos.html' | relative_url }}#v-{{ v.id }}" aria-hidden="true" tabindex="-1">{% if v.thumb %}<img src="{{ v.thumb }}" alt="" loading="lazy">{% else %}{% include icon.html icon=vi.icon size=40 %}{% endif %}<span class="play"></span></a>
+<p class="row-title"><a href="{{ '/videos.html' | relative_url }}#v-{{ v.id }}">{{ v.title }}</a></p>
+</li>
+{% endfor %}
+</ul>
+<a class="more-link" href="{{ '/videos.html' | relative_url }}">All videos →</a>
+</section>
 
 </div>
-
-
-
-<!--  START: Example of the new Project Group Card 
-        <div class="project-group-card">
-            <h3>eigensound | synth (Web Synthesizer)</h3>
-            <ul class="project-group-list">
-
-                <li class="project-group-item">
-                    <span class="item-description">
-                        <strong>Latest Stable (v3.0):</strong> MIDI synth with oscillators and effects. Recommended for general use.
-                    </span>
-                    <div class="item-links">
-                        <a href="eigensound-web-synth-app_v3.html" class="launch">Launch App</a>
-                        <a href="#">Docs</a>
-                    </div>
-                </li>
-
-                <li class="project-group-item">
-                    <span class="item-description">
-                        <strong>Experimental (v3.1-beta):</strong> Includes new physics models and experimental UI. May have bugs.
-                    </span>
-                    <div class="item-links">
-                        <a href="#" class="launch">Launch Beta</a>
-                        <a href="#">Release Notes</a>
-                    </div>
-                </li>
-
-                <li class="project-group-item">
-                    <span class="item-description">
-                        <strong>Legacy (v2.5):</strong> Older version for compatibility testing.
-                    </span>
-                    <div class="item-links">
-                        <a href="#">Launch Legacy</a>
-                    </div>
-                </li>
-
-            </ul>
-
-         
-        </div>
--->      
-        <!-- END: Example of the new Project Group Card -->
-
-        <div class="add-pages">
-            <h3>ⓘ NOTE: Sonification Utilities in Development:</h3>
-            <p>1. This serves as a demo and PoC for "Eigensound" sonification tools.</p>
-            <p>2. Select the development demo from the list. Some apps are very early releases, so expect placeholder features and bugs. Proceed carefully, do not test on powerful sound systems. </p>
-            <p>3. When stuck with slowed down performance or a looping note, refresh the browser page with Ctrl + R (or Cmd + R on a Mac), or hard refresh (add SHIFT to the previous shortcut).</p>
-            <p>4. More pre-alpha utilies will be added for testing.Final versions may be posted here or on separate repos.</p>
-            
-            <a href="https://github.com/sandner-art/VST-Eigensound-Lite" class="github-link" target="_blank">View on GitHub →</a>
-            <a href="https://github.com/sandner-art/VST-Eigensound-Lite" class="github-link" target="_blank">View eigensound →</a>            
-        </div>
-        
-        <p class="subtitle">Open-source scientific sonification research. Copyright © 2025 Daniel Sandner.</p>
-        <img src="eigen-logo-short.png" alt="Eigensound Short Logo" class="logo">
-    </div>
-</body>
-</html>

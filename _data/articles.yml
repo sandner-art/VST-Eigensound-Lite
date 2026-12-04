@@ -1,0 +1,19 @@
+# Guides and explanations that already live elsewhere on the site.
+# New long-form writing goes into _posts/ instead (see _drafts/article-template.md);
+# posts appear above these links automatically.
+- kind: Explanation
+  title: "Why “eigensound”? Eigenvectors, eigenvalues and sound"
+  text: "What an eigenmode is, and why the lab is named after it."
+  url: "/about.html#why-eigensound"
+- kind: Guide
+  title: "Eigensound Lite user guide"
+  text: "Presets, potential wells, quantum modes and the sequencer."
+  url: "/docs/user-guide.html"
+- kind: Guide
+  title: "User guide: eigensound|vector"
+  text: "Building a system matrix and playing its eigenmodes."
+  url: "/docs/user-guide-eigensound-vector.html"
+- kind: Guide
+  title: "Tips & exploration guide"
+  text: "Starting points for exploring the instruments."
+  url: "/docs/tips.html"

@@ -1,0 +1,11 @@
+# Catalogue filters. A repo topic "field-<id>" puts a GitHub repo into that field.
+- id: quantum
+  label: "Quantum & eigen"
+- id: geometry
+  label: "Geometry & mathematics"
+- id: physics
+  label: "Physics & motion"
+- id: image
+  label: "Sound & image"
+- id: tools
+  label: "Tools"
