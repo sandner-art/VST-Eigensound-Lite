@@ -1,40 +1,150 @@
 {
-  "news": [],
-  "repos": [
+  "changed_at": "2026-12-04T16:06:53Z",
+  "news": [
     {
-      "created_at": null,
-      "description": "Browser-based workbench for developing game sound effects.",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/SFXWorkbench",
-      "hidden": false,
-      "homepage": "",
-      "language": "JavaScript",
-      "name": "SFXWorkbench",
-      "owner": "eigensoundlab",
-      "pushed_at": null,
-      "spotlight": false,
-      "topics": [],
-      "url": "https://github.com/eigensoundlab/SFXWorkbench"
+      "date": "2026-12-01",
+      "tag": "Release",
+      "text": "Kurator for research and archives, TIFF and Photoshop layers, and recording sessions from a phone.",
+      "title": "kurator v0.20.0",
+      "url": "https://github.com/eigensoundlab/kurator/releases/tag/v0.20.0"
     },
     {
-      "created_at": null,
-      "description": "Research prototype of novel waveform visualizations.",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/playhead",
-      "hidden": false,
-      "homepage": "",
-      "language": "JavaScript",
-      "name": "playhead",
-      "owner": "eigensoundlab",
-      "pushed_at": null,
-      "spotlight": false,
-      "topics": [],
+      "date": "2026-12-01",
+      "tag": "Release",
+      "text": "Render passes and HDRIs, Inspect for 3D models, and a print output preview with spot colours, overprint and screen printing.",
+      "title": "Kurator 0.21.0",
+      "url": "https://github.com/eigensoundlab/kurator/releases/tag/v0.21.0"
+    },
+    {
+      "date": "2026-11-19",
+      "tag": "Release",
+      "text": "Follows Ballistic 3603078, which adds a family of game sounds (liquids, mechanisms, heat, fire, footsteps, voices,",
+      "title": "ballistic-engine Ballistic Engine 0.5.0",
+      "url": "https://github.com/eigensoundlab/ballistic-engine/releases/tag/v0.5.0"
+    },
+    {
+      "date": "2026-11-19",
+      "tag": "New repository",
+      "text": "",
+      "title": "ballistic-engine",
+      "url": "https://github.com/eigensoundlab/ballistic-engine"
+    },
+    {
+      "date": "2026-11-16",
+      "tag": "New repository",
+      "text": "",
+      "title": "kurator-capture",
+      "url": "https://github.com/eigensoundlab/kurator-capture"
+    },
+    {
+      "date": "2026-11-14",
+      "tag": "New repository",
+      "text": "",
+      "title": "ballistic",
+      "url": "https://github.com/eigensoundlab/ballistic"
+    },
+    {
+      "date": "2026-11-13",
+      "tag": "New repository",
+      "text": "",
+      "title": "eigenchip",
+      "url": "https://github.com/eigensoundlab/eigenchip"
+    },
+    {
+      "date": "2026-11-11",
+      "tag": "Release",
+      "text": "Levels (playhead levels, Playhead.levels, src/levels.js, [docs/LEVELS.md](docs/LEVELS.md)): many files at",
+      "title": "Playhead 0.4.0",
+      "url": "https://github.com/eigensoundlab/playhead/releases/tag/v0.4.0"
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "New repository",
+      "text": "",
+      "title": "listener",
+      "url": "https://github.com/eigensoundlab/listener"
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "Release",
+      "text": "The desktop app now installs Kurator by itself: no Python, Terminal or scripts. Plus sounds to and from SFX Workbench, Blender material reports and renders, an…",
+      "title": "kurator v0.19.1",
+      "url": "https://github.com/eigensoundlab/kurator/releases/tag/v0.19.1"
+    },
+    {
+      "date": "2026-11-07",
+      "tag": "Release",
+      "text": "Playhead reads a sound's analysis as curves, events and structure, and draws them in place of the bare waveform. 0.3.0 adds new ways to see rhythm and form, pr…",
+      "title": "Playhead 0.3.0",
+      "url": "https://github.com/eigensoundlab/playhead/releases/tag/v0.3.0"
+    },
+    {
+      "date": "2026-11-06",
+      "tag": "New repository",
+      "text": "Audio terms for translations definitions. ",
+      "title": "sound-vocabulary",
+      "url": "https://github.com/eigensoundlab/sound-vocabulary"
+    },
+    {
+      "date": "2026-11-05",
+      "tag": "Release",
+      "text": "The first release with a library API, so other apps can embed Playhead, and with looks: the strip is now composed",
+      "title": "playhead v0.2.0",
+      "url": "https://github.com/eigensoundlab/playhead/releases/tag/v0.2.0"
+    },
+    {
+      "date": "2026-11-02",
+      "tag": "New repository",
+      "text": "Research prototype of novel waveform visualizations.",
+      "title": "playhead",
       "url": "https://github.com/eigensoundlab/playhead"
     },
     {
-      "created_at": null,
+      "date": "2026-11-02",
+      "tag": "New repository",
+      "text": "Asset preview and management.",
+      "title": "kurator",
+      "url": "https://github.com/eigensoundlab/kurator"
+    },
+    {
+      "date": "2026-10-31",
+      "tag": "Release",
+      "text": "Project Navigator 0.5.2 for Unity 6.6+",
+      "title": "project-navigator v0.5.2",
+      "url": "https://github.com/eigensoundlab/project-navigator/releases/tag/v0.5.2"
+    },
+    {
+      "date": "2026-10-31",
+      "tag": "Release",
+      "text": "Project Navigator 0.4.2 for Unity 6.6+",
+      "title": "project-navigator v0.4.2",
+      "url": "https://github.com/eigensoundlab/project-navigator/releases/tag/v0.4.2"
+    },
+    {
+      "date": "2026-10-27",
+      "tag": "Release",
+      "text": "Project Navigator 0.3.2 for Unity 6.6+",
+      "title": "project-navigator Project navigator v0.3.2",
+      "url": "https://github.com/eigensoundlab/project-navigator/releases/tag/v0.3.2"
+    },
+    {
+      "date": "2026-10-27",
+      "tag": "New repository",
+      "text": "Fast movement through a Unity project folders, colors for folders and files, shortcut for quick jump between often accessed files.",
+      "title": "project-navigator",
+      "url": "https://github.com/eigensoundlab/project-navigator"
+    },
+    {
+      "date": "2026-10-26",
+      "tag": "New repository",
+      "text": "Browser-based workbench for developing game sound effects.",
+      "title": "SFXWorkbench",
+      "url": "https://github.com/eigensoundlab/SFXWorkbench"
+    }
+  ],
+  "repos": [
+    {
+      "created_at": "2026-11-02T21:09:40Z",
       "description": "Asset preview and management.",
       "featured": false,
       "field": null,
@@ -44,30 +154,184 @@
       "language": "Python",
       "name": "kurator",
       "owner": "eigensoundlab",
-      "pushed_at": null,
+      "pushed_at": "2026-12-01T21:28:16Z",
       "spotlight": false,
-      "topics": [],
+      "topics": [
+        "asset-management",
+        "assets-management",
+        "file-handling",
+        "file-management",
+        "file-manager",
+        "game-dev",
+        "game-development",
+        "gamedev",
+        "image-classification"
+      ],
       "url": "https://github.com/eigensoundlab/kurator"
     },
     {
-      "created_at": null,
-      "description": "Audio terms for translation definitions.",
+      "created_at": "2026-11-19T02:06:24Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/ballistic-engine",
+      "hidden": false,
+      "homepage": "",
+      "language": "C",
+      "name": "ballistic-engine",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-19T06:51:23Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/ballistic-engine"
+    },
+    {
+      "created_at": "2026-11-14T20:22:27Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/ballistic",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/ballistic/",
+      "language": "JavaScript",
+      "name": "ballistic",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-19T06:16:05Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/ballistic"
+    },
+    {
+      "created_at": "2026-11-13T12:47:49Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/eigenchip",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/eigenchip/",
+      "language": "Python",
+      "name": "eigenchip",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-17T22:44:06Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/eigenchip"
+    },
+    {
+      "created_at": "2026-11-16T11:55:04Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/kurator-capture",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/kurator-capture/",
+      "language": "JavaScript",
+      "name": "kurator-capture",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-16T11:55:44Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/kurator-capture"
+    },
+    {
+      "created_at": "2026-10-26T00:42:15Z",
+      "description": "Browser-based workbench for developing game sound effects.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/SFXWorkbench",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/SFXWorkbench/",
+      "language": "JavaScript",
+      "name": "SFXWorkbench",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-15T20:52:49Z",
+      "spotlight": false,
+      "topics": [
+        "game-dev",
+        "game-development",
+        "sound",
+        "sound-design",
+        "sound-effects",
+        "sound-processing",
+        "sound-synthesis"
+      ],
+      "url": "https://github.com/eigensoundlab/SFXWorkbench"
+    },
+    {
+      "created_at": "2026-11-10T20:33:14Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/listener",
+      "hidden": false,
+      "homepage": "",
+      "language": "Python",
+      "name": "listener",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-14T03:56:47Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/listener"
+    },
+    {
+      "created_at": "2026-11-02T21:40:03Z",
+      "description": "Research prototype of novel waveform visualizations.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/playhead",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/playhead/",
+      "language": "JavaScript",
+      "name": "playhead",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-11-11T09:15:11Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/playhead"
+    },
+    {
+      "created_at": "2026-11-06T09:16:30Z",
+      "description": "Audio terms for translations definitions. ",
       "featured": false,
       "field": null,
       "full_name": "eigensoundlab/sound-vocabulary",
       "hidden": false,
-      "homepage": "",
+      "homepage": "https://eigensoundlab.github.io/sound-vocabulary/",
       "language": "Python",
       "name": "sound-vocabulary",
       "owner": "eigensoundlab",
-      "pushed_at": null,
+      "pushed_at": "2026-11-07T11:46:48Z",
       "spotlight": false,
-      "topics": [],
+      "topics": [
+        "audio",
+        "audio-analysis",
+        "audio-processing",
+        "sound-design",
+        "sound-processing",
+        "sound-synthesis",
+        "translation"
+      ],
       "url": "https://github.com/eigensoundlab/sound-vocabulary"
     },
     {
-      "created_at": null,
-      "description": "Quick navigation through Unity project folders.",
+      "created_at": "2026-10-28T12:50:35Z",
+      "description": "OpenUPM - Open Source Unity Package Registry (UPM)",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/openupm",
+      "hidden": true,
+      "homepage": "https://openupm.com",
+      "language": "",
+      "name": "openupm",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-10-31T05:45:15Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/openupm"
+    },
+    {
+      "created_at": "2026-10-27T17:11:14Z",
+      "description": "Fast movement through a Unity project folders, colors for folders and files, shortcut for quick jump between often accessed files.",
       "featured": false,
       "field": null,
       "full_name": "eigensoundlab/project-navigator",
@@ -76,10 +340,86 @@
       "language": "C#",
       "name": "project-navigator",
       "owner": "eigensoundlab",
-      "pushed_at": null,
+      "pushed_at": "2026-10-31T05:36:03Z",
       "spotlight": false,
-      "topics": [],
+      "topics": [
+        "unity",
+        "unity-editor",
+        "unity-package",
+        "unity3d"
+      ],
       "url": "https://github.com/eigensoundlab/project-navigator"
+    },
+    {
+      "created_at": "2025-09-09T01:10:43Z",
+      "description": "Interactive, real-time art application for mobile devices that simulates and visualizes a universal principle of self-organization. It generates and compares complex, filamentary networks based on a single, unified algorithm. ",
+      "featured": false,
+      "field": null,
+      "full_name": "sandner-art/Poly-Sim",
+      "hidden": false,
+      "homepage": "https://sandner-art.github.io/Poly-Sim/",
+      "language": "HTML",
+      "name": "Poly-Sim",
+      "owner": "sandner-art",
+      "pushed_at": "2025-09-21T09:53:40Z",
+      "spotlight": false,
+      "topics": [
+        "generative-art",
+        "physarum",
+        "self-organization",
+        "self-organizing"
+      ],
+      "url": "https://github.com/sandner-art/Poly-Sim"
+    },
+    {
+      "created_at": "2025-09-04T14:25:50Z",
+      "description": "Interactive experimental environment for the multi-sensory exploration of mathematical functions.",
+      "featured": false,
+      "field": null,
+      "full_name": "sandner-art/Synesthetica",
+      "hidden": false,
+      "homepage": "https://synesthetica.netlify.app/",
+      "language": "TypeScript",
+      "name": "Synesthetica",
+      "owner": "sandner-art",
+      "pushed_at": "2025-09-19T16:58:26Z",
+      "spotlight": false,
+      "topics": [
+        "audiovisual",
+        "mathematical-functions",
+        "sound",
+        "soundgenerator",
+        "synthesis",
+        "visualisation"
+      ],
+      "url": "https://github.com/sandner-art/Synesthetica"
+    },
+    {
+      "created_at": "2025-09-12T20:24:10Z",
+      "description": " Audio reactive shader app for experiments. WebGL for high-performance shader rendering and the Web Audio API for real-time audio analysis.",
+      "featured": false,
+      "field": null,
+      "full_name": "sandner-art/Audio-Shader-Studio",
+      "hidden": false,
+      "homepage": "https://sandner-art.github.io/Audio-Shader-Studio/",
+      "language": "HTML",
+      "name": "Audio-Shader-Studio",
+      "owner": "sandner-art",
+      "pushed_at": "2025-09-14T00:18:37Z",
+      "spotlight": false,
+      "topics": [
+        "audio",
+        "audio-analysis",
+        "audio-visualizer",
+        "realtime-audio",
+        "shader-effects",
+        "shader-programming",
+        "shaders",
+        "spectral-analysis",
+        "webgl",
+        "webgl2"
+      ],
+      "url": "https://github.com/sandner-art/Audio-Shader-Studio"
     }
   ]
 }
