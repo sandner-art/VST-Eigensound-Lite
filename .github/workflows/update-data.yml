@@ -1,0 +1,59 @@
+name: Update site data
+
+# Once a day: read the public GitHub repos, their topics and releases, plus the
+# paper folders, and save the result into _data/. The site is built from those
+# saved files, so if this workflow ever stops the site keeps its last state.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"        # 04:17 UTC every day
+  workflow_dispatch:             # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "papers/**"
+      - "scripts/**"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-site-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # full history, for the papers' last-changed dates
+
+      - name: Refresh data files
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_data.py
+
+      - name: Commit if something changed
+        id: commit
+        run: |
+          git add _data/github.json _data/papers_auto.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing changed."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: automatic update"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # A push made by a workflow may not start a GitHub Pages build by itself,
+      # so ask for one. Harmless if a build is already on its way.
+      - name: Ask GitHub Pages to rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Could not request a Pages build; it will pick the change up on the next push."

@@ -1,0 +1,21 @@
+{
+  "P1": {
+    "draft": 6,
+    "folder": "papers/P1",
+    "updated": "2025-06-28"
+  },
+  "P2": {
+    "folder": "papers/P2-GR-QM",
+    "updated": "2025-07-05"
+  },
+  "P3": {
+    "draft": 3,
+    "folder": "papers/P3-Eigenvectors",
+    "updated": "2025-07-06"
+  },
+  "P4": {
+    "draft": 2,
+    "folder": "papers/P4-Inversive",
+    "updated": "2025-07-11"
+  }
+}
