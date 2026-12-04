@@ -1,0 +1,274 @@
+# Instruments and tools shown on the home page.
+#
+# One entry per tool. Order here is the order in the catalogue.
+#   id            short unique name (used by papers.yml and videos.yml)
+#   field         one of the ids in _data/fields.yml
+#   url           where "Launch" goes: a path on this site or a full address
+#   launch_label  optional button text on a Featured card instead of "Launch"
+#   docs, code    optional extra links
+#   repo          optional "owner/name" on GitHub; adds the last-updated date
+#                 and lets repo topics (eigensound-featured, eigensound-spotlight,
+#                 eigensound-hide) control this entry
+#   featured      true = show in the Featured row (first 3 win)
+#   spotlight     true = the featured card that gets the warm pulse
+#   featured_text longer text for the Featured card
+#   more_label, more_url   second button on the Featured card
+#   updated       optional "YYYY-MM-DD" for tools without their own repo
+#   icon          three SVG paths on a 100x100 grid: dash (dashed orbit lines),
+#                 solid (strokes), fill (filled shapes). Leave out for a default icon.
+
+- id: "lite"
+  name: "eigensound | lite"
+  field: "quantum"
+  blurb: "Test app for dual-validity sonification of quantum systems."
+  url: "/eigensound_lite"
+  docs: "/docs/user-guide.html"
+  featured: true
+  featured_text: "The first eigensound instrument: quantum systems turned into playable spectra, with presets, potential wells and a sequencer."
+  more_label: "User guide"
+  more_url: "/docs/user-guide.html"
+  icon:
+    dash: "M30,50a20,20 0 1,0 40,0a20,20 0 1,0 -40,0M18,50a32,32 0 1,0 64,0a32,32 0 1,0 -64,0M6,50a44,44 0 1,0 88,0a44,44 0 1,0 -88,0"
+    fill: "M44,50a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"
+
+- id: "grqm"
+  name: "eigensound | gr.qm"
+  field: "quantum"
+  blurb: "Sonification of general relativity and quantum mechanics."
+  url: "/eigensound_improved_v35"
+  icon:
+    dash: "M38,50a12,12 0 1,0 24,0a12,12 0 1,0 -24,0"
+    solid: "M5,50H20L25,45V55L30,50M68,32L74,26M68,68L74,74M32,68L26,74M32,32L26,26"
+    fill: "M44,50a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"
+
+- id: "alpha"
+  name: "eigensound | alpha"
+  field: "quantum"
+  blurb: "Eigenvalues and eigenvectors as sound (v0.3.0a)."
+  url: "/eigensound-v030-complete"
+  icon:
+    dash: "M25,85A25,15 0 0,1 75,85M10,85A40,25 0 0,1 90,85"
+    solid: "M30,72V20M40,78V40M50,85V10M60,78V50M70,72V30"
+    fill: "M42,85a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"
+
+- id: "vector"
+  name: "eigensound | vector"
+  field: "quantum"
+  blurb: "Instruments built on eigenvalue sonification."
+  url: "/eigensound-vector_v98"
+  docs: "/docs/user-guide-eigensound-vector.html"
+  featured: true
+  spotlight: true
+  featured_text: "Build a system matrix and play its eigenmodes: eigenvalues set the resonant frequencies, eigenvectors shape the timbre."
+  more_label: "User guide"
+  more_url: "/docs/user-guide-eigensound-vector.html"
+  icon:
+    dash: "M25,85A25,15 0 0,1 75,85M10,85A40,25 0 0,1 90,85"
+    solid: "M20,40C30,10 40,50 50,40L60,20V60L70,50C80,30 85,60 90,50"
+    fill: "M42,85a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"
+
+- id: "synth"
+  name: "eigensound | synth"
+  field: "quantum"
+  blurb: "MIDI synth whose timbres come from equations in physics."
+  url: "/eigensound-web-synth-app_v3"
+  icon:
+    dash: "M10,50H90"
+    solid: "M10,50C20,20 30,20 40,50S60,80 70,50S84,28 90,40"
+    fill: "M35,50a5,5 0 1,0 10,0a5,5 0 1,0 -10,0"
+
+- id: "molecular"
+  name: "eigen~ molecular"
+  field: "quantum"
+  blurb: "The structure of molecules turned into sound and pattern."
+  url: "/code/Quantum-Molecular/MolecularSynth/molecular_vst_interface_v26.html"
+  docs: "/code/Quantum-Molecular/MolecularSynth/README.html"
+  icon:
+    dash: "M8,50a42,42 0 1,0 84,0a42,42 0 1,0 -84,0"
+    solid: "M30,35L50,50L72,38M50,50L46,76"
+    fill: "M24,35a6,6 0 1,0 12,0a6,6 0 1,0 -12,0M42,50a8,8 0 1,0 16,0a8,8 0 1,0 -16,0M67,38a5,5 0 1,0 10,0a5,5 0 1,0 -10,0M40,76a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"
+
+- id: "ingeo"
+  name: "eigensound | ingeo"
+  field: "geometry"
+  blurb: "Inversive geometry sound laboratory."
+  url: "/inversion_geometry_sound_v10.html"
+  featured: true
+  featured_text: "Circle inversion, Möbius and stereographic transforms applied to sound, in one laboratory."
+  more_label: "Paper abstract"
+  more_url: "/papers.html#p4"
+  icon:
+    dash: "M16,50a34,34 0 1,0 68,0a34,34 0 1,0 -68,0"
+    solid: "M50,50a12,12 0 1,0 24,0a12,12 0 1,0 -24,0M88,12V88"
+    fill: "M46,50a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "geometric"
+  name: "eigen~ geometric"
+  field: "geometry"
+  blurb: "Percussion patterns from geometric ratios."
+  url: "/eigensound-geometric/"
+  icon:
+    dash: "M14,50a36,36 0 1,0 72,0a36,36 0 1,0 -72,0"
+    solid: "M50,14L81,68H19Z"
+    fill: "M46,14a4,4 0 1,0 8,0a4,4 0 1,0 -8,0M77,68a4,4 0 1,0 8,0a4,4 0 1,0 -8,0M15,68a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "euclid"
+  name: "eigen~ euclid"
+  field: "geometry"
+  blurb: "Euclid for eye and ear, after Byrne's 1847 edition."
+  url: "/eigensound-euclid/"
+  docs: "/eigensound-euclid/README.html"
+  icon:
+    dash: "M15,51a35,35 0 1,0 70,0a35,35 0 1,0 -70,0"
+    solid: "M22,72H78L22,30Z"
+    fill: "M18,72a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "spiral"
+  name: "eigen~ spiral"
+  field: "geometry"
+  blurb: "Musical scales laid out on an Archimedean spiral."
+  url: "/code/Archimedea/musical_spiral_visualizer_v18.html"
+  docs: "/code/Archimedea/README.html"
+  icon:
+    dash: "M10,50H90M50,10V90"
+    solid: "M50,50C50,44 58,44 58,51C58,60 44,62 42,50C40,36 60,32 66,48C72,66 46,78 32,60C20,42 42,18 66,26"
+    fill: "M46.5,50a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0"
+
+- id: "polysonic"
+  name: "Polysonic"
+  field: "geometry"
+  blurb: "Geometric sonification through Fourier analysis."
+  url: "https://polysonic.netlify.app/"
+  code: "https://github.com/sandner-art/Polysonic-Fourier"
+  repo: "sandner-art/Polysonic-Fourier"
+  icon:
+    dash: "M14,50a36,36 0 1,0 72,0a36,36 0 1,0 -72,0M73,39a9,9 0 1,0 18,0a9,9 0 1,0 -18,0"
+    solid: "M50,16L82,39L70,77H30L18,39Z"
+    fill: "M78.5,39a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0"
+
+- id: "synesthetica"
+  name: "Synesthetica"
+  field: "geometry"
+  blurb: "Mathematical functions explored by ear and eye."
+  url: "https://synesthetica.netlify.app/"
+  code: "https://github.com/sandner-art/Synesthetica"
+  repo: "sandner-art/Synesthetica"
+  icon:
+    dash: "M12,50H88M50,12V88"
+    solid: "M12,66C30,18 44,22 50,50S70,82 88,34"
+    fill: "M46,50a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "foucault"
+  name: "eigen~ foucault terraphone"
+  field: "physics"
+  blurb: "The Foucault pendulum and the Coriolis effect as an instrument."
+  url: "/eigensound-foucault/"
+  docs: "/eigensound-foucault/README.html"
+  icon:
+    dash: "M16,76A34,11 0 1,0 84,76A34,11 0 1,0 16,76"
+    solid: "M50,10L64,70"
+    fill: "M57,70a7,7 0 1,0 14,0a7,7 0 1,0 -14,0M47,10a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+
+- id: "kinetic"
+  name: "eigen~ kinetic"
+  field: "physics"
+  blurb: "A phone instrument for testing kinetic effects."
+  url: "/mobile_synth_instrument_v12"
+  docs: "/code/Kinetic/Mobile/README.html"
+  icon:
+    dash: "M24,34A28,28 0 0,0 24,66M76,34A28,28 0 0,1 76,66"
+    solid: "M38,22H62V78H38Z"
+    fill: "M47,70a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+
+- id: "cymatix"
+  name: "Cymatix"
+  field: "physics"
+  blurb: "Chladni figures, particle clouds and shapes bent by sound."
+  url: "https://cymatix.netlify.app/"
+  code: "https://github.com/sandner-art/Cymatic-Chladni-Explorer"
+  repo: "sandner-art/Cymatic-Chladni-Explorer"
+  icon:
+    dash: "M30,50a20,20 0 1,0 40,0a20,20 0 1,0 -40,0M18,18L82,82M82,18L18,82"
+    solid: "M18,18H82V82H18Z"
+    fill: "M46,50a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "polysim"
+  name: "Poly-Sim"
+  field: "physics"
+  blurb: "Self-organizing networks on a 2D plane (silent)."
+  url: "https://sandner-art.github.io/Poly-Sim/"
+  code: "https://github.com/sandner-art/Poly-Sim"
+  repo: "sandner-art/Poly-Sim"
+  icon:
+    dash: "M8,50a42,42 0 1,0 84,0a42,42 0 1,0 -84,0"
+    solid: "M25,30L50,45L75,28M50,45L38,72L70,70L50,45"
+    fill: "M20,30a5,5 0 1,0 10,0a5,5 0 1,0 -10,0M44,45a6,6 0 1,0 12,0a6,6 0 1,0 -12,0M70,28a5,5 0 1,0 10,0a5,5 0 1,0 -10,0M33,72a5,5 0 1,0 10,0a5,5 0 1,0 -10,0M65,70a5,5 0 1,0 10,0a5,5 0 1,0 -10,0"
+
+- id: "viz"
+  name: "eigensound | viz"
+  field: "image"
+  blurb: "Real-time music visualization from physics-based audio analysis."
+  url: "/scientific_music_visualizer_v20"
+  icon:
+    dash: "M12,82H88"
+    solid: "M20,82V56M32,82V34M44,82V48M56,82V20M68,82V42M80,82V60"
+
+- id: "shader"
+  name: "Audio Shader Studio"
+  field: "image"
+  blurb: "Audio-reactive shader visuals in WebGL."
+  url: "https://sandner-art.github.io/Audio-Shader-Studio/"
+  code: "https://github.com/sandner-art/Audio-Shader-Studio"
+  repo: "sandner-art/Audio-Shader-Studio"
+  icon:
+    dash: "M24,50a26,26 0 1,0 52,0a26,26 0 1,0 -52,0"
+    solid: "M50,50V12M50,50L83,31M50,50L83,69M50,50V88M50,50L17,69M50,50L17,31"
+    fill: "M44,50a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"
+
+- id: "playhead"
+  name: "playhead"
+  field: "image"
+  blurb: "Research prototype of novel waveform visualizations."
+  url: "https://github.com/eigensoundlab/playhead"
+  launch_label: "Repository"
+  repo: "eigensoundlab/playhead"
+  icon:
+    dash: "M56,50L62,36L70,62L78,42L88,54"
+    solid: "M12,50L20,38L28,62L36,30L44,58M50,12V88"
+    fill: "M46,12a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "sfxworkbench"
+  name: "SFXWorkbench"
+  field: "tools"
+  blurb: "Browser-based workbench for developing game sound effects."
+  url: "https://github.com/eigensoundlab/SFXWorkbench"
+  launch_label: "Repository"
+  repo: "eigensoundlab/SFXWorkbench"
+  icon:
+    dash: "M10,76H90"
+    solid: "M12,76L28,24L42,48H66L86,76"
+    fill: "M24,24a4,4 0 1,0 8,0a4,4 0 1,0 -8,0"
+
+- id: "sound-vocabulary"
+  name: "sound-vocabulary"
+  field: "tools"
+  blurb: "Audio terms for translation definitions."
+  url: "https://github.com/eigensoundlab/sound-vocabulary"
+  launch_label: "Repository"
+  repo: "eigensoundlab/sound-vocabulary"
+  icon:
+    dash: "M56,64a14,14 0 1,0 28,0a14,14 0 1,0 -28,0"
+    solid: "M20,34H62M20,50H76M20,66H46"
+    fill: "M67,64a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+
+- id: "kurator"
+  name: "kurator"
+  field: "tools"
+  blurb: "Asset preview and management."
+  url: "https://github.com/eigensoundlab/kurator"
+  launch_label: "Repository"
+  repo: "eigensoundlab/kurator"
+  icon:
+    dash: "M36,42H78V76H36Z"
+    solid: "M22,26H64V60H22Z"
+    fill: "M27,34a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"

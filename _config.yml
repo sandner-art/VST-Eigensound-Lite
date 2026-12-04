@@ -1,0 +1,34 @@
+# eigensound.com site settings (Jekyll, built by GitHub Pages)
+title: "eigensound|lab"
+tagline: "Quantum-relativistic sound synthesis with eigenmode resonance and other mishaps"
+description: "eigensound|lab is an open-source research hub for sound, image and physics: playable sonification instruments, the papers behind them, and notes on how they work."
+url: "https://eigensound.com"
+author: "Daniel Sandner"
+social_image: "/eigensound-social-media-01.png"
+
+# Home page behaviour. Change a word here, push, and the site follows.
+hub:
+  github_owner: eigensoundlab   # whose public repos fill "Live from GitHub"
+  warm: "#f5a85a"               # the one warm accent (amber). coral #ff8f6b, gold #f0c05a, rose #f28ca8
+  spotlight_pulse: halo         # halo | border | orbit | none
+  fresh_marker: dot             # dot | ink | ring | none  (recently updated tools)
+  fresh_days: 30                # how long a tool counts as recently updated
+  featured_max: 3               # 1 to 3 featured cards
+  catalogue_initial: 9          # tiles shown before "Show all"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      section: articles
+      permalink: "/articles/:title/"
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - scripts
+  - Gemfile
+  - Gemfile.lock

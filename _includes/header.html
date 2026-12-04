@@ -1,0 +1,10 @@
+<header class="site-head">
+<a class="logo-link" href="{{ '/' | relative_url }}"><img src="{{ '/eigen-logo.png' | relative_url }}" alt="eigensound|lab" width="157" height="44"></a>
+<nav aria-label="Main">
+<ul class="nav">
+{% for n in site.data.nav %}{% assign on = false %}{% if page.url == n.url or page.section == n.id %}{% assign on = true %}{% endif %}
+<li><a href="{{ n.url | relative_url }}"{% if on %} class="is-on" aria-current="page"{% endif %}>{{ n.title }}</a></li>
+{% endfor %}
+</ul>
+</nav>
+</header>

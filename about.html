@@ -1,31 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | eigensound|lab</title>
-    <meta name="description" content="Learn about the eigensound|lab project, its goals, and the research behind quantum-relativistic sound synthesis.">
-    
-    <!-- Link to external CSS -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <a href="index.html"><img src="eigen-logo.png" alt="Eigensound Logo" class="logo"></a>
-        <p class="subtitle">Quantum-Relativistic Sound Synthesis with Eigenmode Resonance</p>
-        
-        <nav>
-            <ul class="main-nav">
-                <li><a href="index.html" aria-label="Home">Home</a></li>
-                <li><a href="about.html" class="active" aria-label="About the eigensound project">About</a></li>
-                <li><a href="papers.html" aria-label="Research papers on eigensound">Papers</a></li>
-                <li><a href="videos.html" aria-label="Demonstration videos">Videos</a></li>
-            </ul>
-        </nav>
-
-<div class="content-section">
-    <h2>About eigensound|lab</h2>
-
+---
+layout: default
+title: About
+description: "About eigensound|lab, an open-source research and education project on sonification, sound synthesis and visualization, and why it is called eigensound."
+---
+<div class="about-mark">
 <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="quantum-harmony-title">
     <title id="quantum-harmony-title">Quantum Harmony Icon</title>
     <g stroke="black" stroke-width="2" fill="none">
@@ -41,6 +19,8 @@
         <path d="M 50,85 L 50,70" stroke-linecap="round" />
     </g>
 </svg>
+</div>
+<h1>About eigensound|lab</h1>
 
     <p>
         <strong>eigensound|lab</strong> is an open-source research and education project exploring the intersection of <strong>mathematics, theoretical physics, and digital audio</strong>. Our main focus is <strong>sonification</strong>—the art of translating data and complex mathematical models into sound—alongside innovative alternative visualization techniques.
@@ -56,7 +36,7 @@
 
 
 
-    <hr> <h2>Why "eigensound"?</h2>
+    <h2 id="why-eigensound">Why "eigensound"?</h2>
     <p>
         The name "eigensound" is directly inspired by fundamental concepts in mathematics and physics: <strong>eigenvectors</strong> and <strong>eigenvalues</strong>.
     </p>
@@ -64,6 +44,8 @@
         Imagine a system, like a vibrating string or a quantum particle. When you apply an operation or a transformation to this system, it usually changes its state or direction. However, for certain special states, the system only scales—it gets stronger or weaker, but its fundamental character or direction remains the same. These special states are called <strong>eigenvectors</strong>.
     </p>
 
+<div class="figure-row">
+<figure>
 <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="eigen-transformation-title">
     <title id="eigen-transformation-title">Eigenvector Transformation</title>
     <g stroke="black" fill="none">
@@ -87,7 +69,9 @@
         </defs>
     </g>
 </svg>
-
+<figcaption>Eigenvector Transformation</figcaption>
+</figure>
+<figure>
 <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="eigenmode-vibration-title">
     <title id="eigenmode-vibration-title">Eigenmode Vibration</title>
     <g stroke="black" fill="none" stroke-linecap="round">
@@ -104,7 +88,9 @@
         <circle cx="50" cy="50" r="3" fill="black" opacity="0.7"/> <path d="M 90,45 L 95,40 M 90,55 L 95,60" stroke-width="2"/>
     </g>
 </svg>
-
+<figcaption>Eigenmode Vibration</figcaption>
+</figure>
+<figure>
 <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-labelledby="stable-direction-title">
     <title id="stable-direction-title">Stable Direction Under Transformation</title>
     <g stroke="black" fill="none">
@@ -125,6 +111,9 @@
         </defs>
     </g>
 </svg>
+<figcaption>Stable Direction Under Transformation</figcaption>
+</figure>
+</div>
 
     <p>
         The amount by which these eigenvectors are scaled is called their <strong>eigenvalue</strong>, where "eigen" is meaning its own, characteristic property. Think of it as a unique "fingerprint" or inherent characteristic of that specific state within the system.
@@ -132,9 +121,3 @@
     <p>
         We often use these concepts to model how complex systems behave and resonate; we translate these mathematical behaviors into sound, creating "eigensounds" that explore or interpret the intrinsic properties of the underlying data or physical models. While our interactive apps encompass a broad spectrum of mathematical and physical simulations and sonifications, including innovative visualizations of various phenomena, the core idea of uncovering these inherent "modes" and "characteristics" through sound remains a principle embedded in the very name <strong>eigensound</strong>.
     </p>
-</div>
-
-        <p class="subtitle" style="margin-top: 40px;">Open-source scientific sonification research. Copyright © 2025 Daniel Sandner.</p>
-    </div>
-</body>
-</html>

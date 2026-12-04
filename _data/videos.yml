@@ -1,0 +1,9 @@
+# Videos. "id" is the YouTube video id (the part after watch?v=).
+#   instrument   id from instruments.yml; its icon is used as the tile picture
+#   thumb        optional path to your own thumbnail image (16:9)
+- id: ic9H5uYrxuE
+  title: "eigensound | lite demo"
+  instrument: lite
+- id: DdwzGqNt2wo
+  title: "The Geometric Rhythm Lab demo"
+  instrument: geometric

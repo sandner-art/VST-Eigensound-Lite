@@ -1,0 +1,10 @@
+{%- comment -%} icon.html — icon: {dash, solid, fill} paths on a 100x100 grid; size in px {%- endcomment -%}
+<svg class="icon" viewBox="0 0 100 100" width="{{ include.size | default: 48 }}" height="{{ include.size | default: 48 }}" aria-hidden="true" focusable="false">
+{%- if include.icon -%}
+{%- if include.icon.dash %}<path class="i-dash" d="{{ include.icon.dash }}"/>{% endif -%}
+{%- if include.icon.solid %}<path class="i-solid" d="{{ include.icon.solid }}"/>{% endif -%}
+{%- if include.icon.fill %}<path class="i-fill" d="{{ include.icon.fill }}"/>{% endif -%}
+{%- else -%}
+<path class="i-dash" d="M22,50a28,28 0 1,0 56,0a28,28 0 1,0 -56,0M8,50a42,42 0 1,0 84,0a42,42 0 1,0 -84,0"/><path class="i-fill" d="M43,50a7,7 0 1,0 14,0a7,7 0 1,0 -14,0"/>
+{%- endif -%}
+</svg>

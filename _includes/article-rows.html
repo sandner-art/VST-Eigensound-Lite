@@ -1,0 +1,20 @@
+{%- comment -%} article-rows.html — max (optional). Posts first, then the links in _data/articles.yml. {%- endcomment -%}
+{% assign shown = 0 %}{% assign rows_max = include.max | default: 1000 %}
+<ul class="journal">
+{% for post in site.posts %}{% if shown < rows_max %}{% assign shown = shown | plus: 1 %}
+<li><a class="journal-row" href="{{ post.url | relative_url }}">
+<span class="kicker">{{ post.kind | default: "Article" }} · {{ post.date | date: "%-d %b %Y" }}</span>
+<span class="journal-title">{{ post.title }}</span>
+{% if post.summary %}<span class="journal-text">{{ post.summary }}</span>{% endif %}
+<span class="read">Read →</span>
+</a></li>
+{% endif %}{% endfor %}
+{% for a in site.data.articles %}{% if shown < rows_max %}{% assign shown = shown | plus: 1 %}
+<li><a class="journal-row" href="{{ a.url }}">
+<span class="kicker">{{ a.kind }}</span>
+<span class="journal-title">{{ a.title }}</span>
+{% if a.text %}<span class="journal-text">{{ a.text }}</span>{% endif %}
+<span class="read">Read →</span>
+</a></li>
+{% endif %}{% endfor %}
+</ul>

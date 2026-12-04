@@ -1,0 +1,13 @@
+# Hand-written news. New repositories and releases on GitHub are added
+# automatically by the daily update (see _data/github.json), so only write
+# here what GitHub cannot know.
+#
+#   date   "YYYY-MM-DD" in quotes
+#   tag    short label, e.g. "New apps", "Paper", "Talk"
+#   url    optional link
+
+- date: "2025-10-04"
+  tag: "New apps"
+  title: "Cymatix and Polysonic join the lab"
+  text: "Chladni figures and Fourier-based geometric sonification are now in the catalogue."
+  url: "/#instruments"

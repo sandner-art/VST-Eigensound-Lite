@@ -436,3 +436,8 @@ cython_debug/
 /results_tests
 /results_jax_tests
 /results_jax_advanced
+
+# Jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata

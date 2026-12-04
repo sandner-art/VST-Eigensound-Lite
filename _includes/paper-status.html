@@ -1,0 +1,3 @@
+{%- comment -%} paper-status.html — paper: entry from papers.yml {%- endcomment -%}
+{% assign pa = site.data.papers_auto[include.paper.id] %}
+<span class="chip">{{ include.paper.status | capitalize }}{% if include.paper.status == "draft" and pa.draft %} {{ pa.draft }}{% endif %}</span>{% if pa.updated %}<span class="meta"> updated <time datetime="{{ pa.updated }}">{{ pa.updated | date: "%b %Y" }}</time></span>{% endif %}
