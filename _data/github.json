@@ -1,5 +1,5 @@
 {
-  "changed_at": "2026-12-04T16:06:53Z",
+  "changed_at": "2026-12-08T15:27:55Z",
   "news": [
     {
       "date": "2026-12-01",
@@ -154,7 +154,7 @@
       "language": "Python",
       "name": "kurator",
       "owner": "eigensoundlab",
-      "pushed_at": "2026-12-01T21:28:16Z",
+      "pushed_at": "2026-12-08T02:54:44Z",
       "spotlight": false,
       "topics": [
         "asset-management",
