@@ -1,5 +1,5 @@
 {
-  "changed_at": "2026-12-08T15:27:55Z",
+  "changed_at": "2026-12-11T20:49:18Z",
   "news": [
     {
       "date": "2026-12-01",
@@ -144,6 +144,62 @@
   ],
   "repos": [
     {
+      "created_at": "2026-10-26T00:42:15Z",
+      "description": "Browser-based workbench for developing game sound effects.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/SFXWorkbench",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/SFXWorkbench/",
+      "language": "JavaScript",
+      "name": "SFXWorkbench",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-11T20:43:48Z",
+      "spotlight": false,
+      "topics": [
+        "game-dev",
+        "game-development",
+        "sound",
+        "sound-design",
+        "sound-effects",
+        "sound-processing",
+        "sound-synthesis"
+      ],
+      "url": "https://github.com/eigensoundlab/SFXWorkbench"
+    },
+    {
+      "created_at": "2026-11-19T02:06:24Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/ballistic-engine",
+      "hidden": false,
+      "homepage": "",
+      "language": "C",
+      "name": "ballistic-engine",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-11T14:24:42Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/ballistic-engine"
+    },
+    {
+      "created_at": "2026-11-14T20:22:27Z",
+      "description": "",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/ballistic",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/ballistic/",
+      "language": "JavaScript",
+      "name": "ballistic",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-11T14:24:10Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/ballistic"
+    },
+    {
       "created_at": "2026-11-02T21:09:40Z",
       "description": "Asset preview and management.",
       "featured": false,
@@ -168,38 +224,6 @@
         "image-classification"
       ],
       "url": "https://github.com/eigensoundlab/kurator"
-    },
-    {
-      "created_at": "2026-11-19T02:06:24Z",
-      "description": "",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/ballistic-engine",
-      "hidden": false,
-      "homepage": "",
-      "language": "C",
-      "name": "ballistic-engine",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-11-19T06:51:23Z",
-      "spotlight": false,
-      "topics": [],
-      "url": "https://github.com/eigensoundlab/ballistic-engine"
-    },
-    {
-      "created_at": "2026-11-14T20:22:27Z",
-      "description": "",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/ballistic",
-      "hidden": false,
-      "homepage": "https://eigensoundlab.github.io/ballistic/",
-      "language": "JavaScript",
-      "name": "ballistic",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-11-19T06:16:05Z",
-      "spotlight": false,
-      "topics": [],
-      "url": "https://github.com/eigensoundlab/ballistic"
     },
     {
       "created_at": "2026-11-13T12:47:49Z",
@@ -232,30 +256,6 @@
       "spotlight": false,
       "topics": [],
       "url": "https://github.com/eigensoundlab/kurator-capture"
-    },
-    {
-      "created_at": "2026-10-26T00:42:15Z",
-      "description": "Browser-based workbench for developing game sound effects.",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/SFXWorkbench",
-      "hidden": false,
-      "homepage": "https://eigensoundlab.github.io/SFXWorkbench/",
-      "language": "JavaScript",
-      "name": "SFXWorkbench",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-11-15T20:52:49Z",
-      "spotlight": false,
-      "topics": [
-        "game-dev",
-        "game-development",
-        "sound",
-        "sound-design",
-        "sound-effects",
-        "sound-processing",
-        "sound-synthesis"
-      ],
-      "url": "https://github.com/eigensoundlab/SFXWorkbench"
     },
     {
       "created_at": "2026-11-10T20:33:14Z",
