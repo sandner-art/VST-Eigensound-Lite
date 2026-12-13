@@ -1,6 +1,13 @@
 {
-  "changed_at": "2026-12-12T19:36:29Z",
+  "changed_at": "2026-12-13T19:02:12Z",
   "news": [
+    {
+      "date": "2026-12-12",
+      "tag": "Release",
+      "text": "2026-12-12",
+      "title": "SFXWorkbench 0.13.0",
+      "url": "https://github.com/eigensoundlab/SFXWorkbench/releases/tag/v0.13.0"
+    },
     {
       "date": "2026-12-11",
       "tag": "Release",
@@ -133,16 +140,33 @@
       "text": "Asset preview and management.",
       "title": "kurator",
       "url": "https://github.com/eigensoundlab/kurator"
-    },
-    {
-      "date": "2026-10-31",
-      "tag": "Release",
-      "text": "Project Navigator 0.5.2 for Unity 6.6+",
-      "title": "project-navigator v0.5.2",
-      "url": "https://github.com/eigensoundlab/project-navigator/releases/tag/v0.5.2"
     }
   ],
   "repos": [
+    {
+      "created_at": "2026-10-26T00:42:15Z",
+      "description": "Browser-based workbench for developing game sound effects.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/SFXWorkbench",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/SFXWorkbench/",
+      "language": "JavaScript",
+      "name": "SFXWorkbench",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-12T20:15:47Z",
+      "spotlight": false,
+      "topics": [
+        "game-dev",
+        "game-development",
+        "sound",
+        "sound-design",
+        "sound-effects",
+        "sound-processing",
+        "sound-synthesis"
+      ],
+      "url": "https://github.com/eigensoundlab/SFXWorkbench"
+    },
     {
       "created_at": "2026-11-13T12:47:49Z",
       "description": "",
@@ -158,30 +182,6 @@
       "spotlight": false,
       "topics": [],
       "url": "https://github.com/eigensoundlab/eigenchip"
-    },
-    {
-      "created_at": "2026-10-26T00:42:15Z",
-      "description": "Browser-based workbench for developing game sound effects.",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/SFXWorkbench",
-      "hidden": false,
-      "homepage": "https://eigensoundlab.github.io/SFXWorkbench/",
-      "language": "JavaScript",
-      "name": "SFXWorkbench",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-12-11T23:10:15Z",
-      "spotlight": false,
-      "topics": [
-        "game-dev",
-        "game-development",
-        "sound",
-        "sound-design",
-        "sound-effects",
-        "sound-processing",
-        "sound-synthesis"
-      ],
-      "url": "https://github.com/eigensoundlab/SFXWorkbench"
     },
     {
       "created_at": "2026-11-14T20:22:27Z",
