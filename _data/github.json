@@ -1,6 +1,27 @@
 {
-  "changed_at": "2026-12-13T19:02:12Z",
+  "changed_at": "2026-12-14T20:47:43Z",
   "news": [
+    {
+      "date": "2026-12-14",
+      "tag": "Release",
+      "text": "Soundtracks: a source kept with everything made of it, and a pool of songs for a game.",
+      "title": "eigenchip 0.17.0",
+      "url": "https://github.com/eigensoundlab/eigenchip/releases/tag/v0.17.0"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "New repository",
+      "text": "Screenshots/snapshots for Unity game and app development, devlogs and research.",
+      "title": "schnapp",
+      "url": "https://github.com/eigensoundlab/schnapp"
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "Release",
+      "text": "Full Changelog: https://github.com/eigensoundlab/schnapp/commits/v0.1.0",
+      "title": "Schnapp 0.1.0",
+      "url": "https://github.com/eigensoundlab/schnapp/releases/tag/v0.1.0"
+    },
     {
       "date": "2026-12-12",
       "tag": "Release",
@@ -81,7 +102,7 @@
     {
       "date": "2026-11-13",
       "tag": "New repository",
-      "text": "",
+      "text": "Research toolkit and score editor for chip music.",
       "title": "eigenchip",
       "url": "https://github.com/eigensoundlab/eigenchip"
     },
@@ -119,30 +140,65 @@
       "text": "Audio terms for translations definitions. ",
       "title": "sound-vocabulary",
       "url": "https://github.com/eigensoundlab/sound-vocabulary"
-    },
-    {
-      "date": "2026-11-05",
-      "tag": "Release",
-      "text": "The first release with a library API, so other apps can embed Playhead, and with looks: the strip is now composed",
-      "title": "playhead v0.2.0",
-      "url": "https://github.com/eigensoundlab/playhead/releases/tag/v0.2.0"
-    },
-    {
-      "date": "2026-11-02",
-      "tag": "New repository",
-      "text": "Research prototype of novel waveform visualizations.",
-      "title": "playhead",
-      "url": "https://github.com/eigensoundlab/playhead"
-    },
-    {
-      "date": "2026-11-02",
-      "tag": "New repository",
-      "text": "Asset preview and management.",
-      "title": "kurator",
-      "url": "https://github.com/eigensoundlab/kurator"
     }
   ],
   "repos": [
+    {
+      "created_at": "2026-11-13T12:47:49Z",
+      "description": "Research toolkit and score editor for chip music.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/eigenchip",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/eigenchip/",
+      "language": "Python",
+      "name": "eigenchip",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-14T01:43:11Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/eigenchip"
+    },
+    {
+      "created_at": "2026-10-28T12:50:35Z",
+      "description": "OpenUPM - Open Source Unity Package Registry (UPM)",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/openupm",
+      "hidden": true,
+      "homepage": "https://openupm.com",
+      "language": "",
+      "name": "openupm",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-13T23:49:05Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/openupm"
+    },
+    {
+      "created_at": "2026-12-13T21:04:29Z",
+      "description": "Screenshots/snapshots for Unity game and app development, devlogs and research.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/schnapp",
+      "hidden": false,
+      "homepage": "",
+      "language": "C#",
+      "name": "schnapp",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-13T23:45:53Z",
+      "spotlight": false,
+      "topics": [
+        "screen-capture",
+        "screenshot",
+        "screenshots",
+        "unity-3d",
+        "unity2d",
+        "unity3d",
+        "unity3d-plugin"
+      ],
+      "url": "https://github.com/eigensoundlab/schnapp"
+    },
     {
       "created_at": "2026-10-26T00:42:15Z",
       "description": "Browser-based workbench for developing game sound effects.",
@@ -166,22 +222,6 @@
         "sound-synthesis"
       ],
       "url": "https://github.com/eigensoundlab/SFXWorkbench"
-    },
-    {
-      "created_at": "2026-11-13T12:47:49Z",
-      "description": "",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/eigenchip",
-      "hidden": false,
-      "homepage": "https://eigensoundlab.github.io/eigenchip/",
-      "language": "Python",
-      "name": "eigenchip",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-12-12T00:03:32Z",
-      "spotlight": false,
-      "topics": [],
-      "url": "https://github.com/eigensoundlab/eigenchip"
     },
     {
       "created_at": "2026-11-14T20:22:27Z",
@@ -312,22 +352,6 @@
         "translation"
       ],
       "url": "https://github.com/eigensoundlab/sound-vocabulary"
-    },
-    {
-      "created_at": "2026-10-28T12:50:35Z",
-      "description": "OpenUPM - Open Source Unity Package Registry (UPM)",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/openupm",
-      "hidden": true,
-      "homepage": "https://openupm.com",
-      "language": "",
-      "name": "openupm",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-10-31T05:45:15Z",
-      "spotlight": false,
-      "topics": [],
-      "url": "https://github.com/eigensoundlab/openupm"
     },
     {
       "created_at": "2026-10-27T17:11:14Z",
