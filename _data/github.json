@@ -1,5 +1,5 @@
 {
-  "changed_at": "2026-12-14T20:47:43Z",
+  "changed_at": "2026-12-16T00:19:39Z",
   "news": [
     {
       "date": "2026-12-14",
@@ -144,6 +144,32 @@
   ],
   "repos": [
     {
+      "created_at": "2026-11-02T21:09:40Z",
+      "description": "Asset preview and management.",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/kurator",
+      "hidden": false,
+      "homepage": "",
+      "language": "Python",
+      "name": "kurator",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-15T02:54:11Z",
+      "spotlight": false,
+      "topics": [
+        "asset-management",
+        "assets-management",
+        "file-handling",
+        "file-management",
+        "file-manager",
+        "game-dev",
+        "game-development",
+        "gamedev",
+        "image-classification"
+      ],
+      "url": "https://github.com/eigensoundlab/kurator"
+    },
+    {
       "created_at": "2026-11-13T12:47:49Z",
       "description": "Research toolkit and score editor for chip music.",
       "featured": false,
@@ -254,32 +280,6 @@
       "spotlight": false,
       "topics": [],
       "url": "https://github.com/eigensoundlab/ballistic-engine"
-    },
-    {
-      "created_at": "2026-11-02T21:09:40Z",
-      "description": "Asset preview and management.",
-      "featured": false,
-      "field": null,
-      "full_name": "eigensoundlab/kurator",
-      "hidden": false,
-      "homepage": "",
-      "language": "Python",
-      "name": "kurator",
-      "owner": "eigensoundlab",
-      "pushed_at": "2026-12-08T02:54:44Z",
-      "spotlight": false,
-      "topics": [
-        "asset-management",
-        "assets-management",
-        "file-handling",
-        "file-management",
-        "file-manager",
-        "game-dev",
-        "game-development",
-        "gamedev",
-        "image-classification"
-      ],
-      "url": "https://github.com/eigensoundlab/kurator"
     },
     {
       "created_at": "2026-11-16T11:55:04Z",
