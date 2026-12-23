@@ -1,6 +1,20 @@
 {
-  "changed_at": "2026-12-22T11:30:37Z",
+  "changed_at": "2026-12-23T11:26:34Z",
   "news": [
+    {
+      "date": "2026-12-23",
+      "tag": "New repository",
+      "text": "Research module for SFX Workbench",
+      "title": "impactify",
+      "url": "https://github.com/eigensoundlab/impactify"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Release",
+      "text": "First version of Impactify: turn any recording into weapon and spell impacts, in the browser.",
+      "title": "Impactify 0.1.0",
+      "url": "https://github.com/eigensoundlab/impactify/releases/tag/v0.1.0"
+    },
     {
       "date": "2026-12-14",
       "tag": "Release",
@@ -126,23 +140,25 @@
       "text": "The desktop app now installs Kurator by itself: no Python, Terminal or scripts. Plus sounds to and from SFX Workbench, Blender material reports and renders, an…",
       "title": "kurator v0.19.1",
       "url": "https://github.com/eigensoundlab/kurator/releases/tag/v0.19.1"
-    },
-    {
-      "date": "2026-11-07",
-      "tag": "Release",
-      "text": "Playhead reads a sound's analysis as curves, events and structure, and draws them in place of the bare waveform. 0.3.0 adds new ways to see rhythm and form, pr…",
-      "title": "Playhead 0.3.0",
-      "url": "https://github.com/eigensoundlab/playhead/releases/tag/v0.3.0"
-    },
-    {
-      "date": "2026-11-06",
-      "tag": "New repository",
-      "text": "Audio terms for translations definitions. ",
-      "title": "sound-vocabulary",
-      "url": "https://github.com/eigensoundlab/sound-vocabulary"
     }
   ],
   "repos": [
+    {
+      "created_at": "2026-12-23T03:21:55Z",
+      "description": "Research module for SFX Workbench",
+      "featured": false,
+      "field": null,
+      "full_name": "eigensoundlab/impactify",
+      "hidden": false,
+      "homepage": "https://eigensoundlab.github.io/impactify/",
+      "language": "JavaScript",
+      "name": "impactify",
+      "owner": "eigensoundlab",
+      "pushed_at": "2026-12-23T06:50:18Z",
+      "spotlight": false,
+      "topics": [],
+      "url": "https://github.com/eigensoundlab/impactify"
+    },
     {
       "created_at": "2026-11-02T21:09:40Z",
       "description": "Asset preview and management.",
