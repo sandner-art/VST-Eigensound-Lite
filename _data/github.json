@@ -1,5 +1,5 @@
 {
-  "changed_at": "2026-12-23T11:26:34Z",
+  "changed_at": "2026-12-24T11:26:21Z",
   "news": [
     {
       "date": "2026-12-23",
@@ -154,7 +154,7 @@
       "language": "JavaScript",
       "name": "impactify",
       "owner": "eigensoundlab",
-      "pushed_at": "2026-12-23T06:50:18Z",
+      "pushed_at": "2026-12-23T18:46:29Z",
       "spotlight": false,
       "topics": [],
       "url": "https://github.com/eigensoundlab/impactify"
